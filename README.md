@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou Eduardo Hirle Cabral!
+# 👋 Olá, eu sou Eduardo Cabral!
 
 <h3 align="center">💻 Desenvolvedor em formação | Tecnologia e Desenvolvimento de Software</h3>
 
@@ -23,7 +23,7 @@
 
 ## 🚀 Sobre mim
 
-- 👨‍💻 Prazer, Meu nome é Eduardo Hirle Cabral.
+- 👨‍💻 Prazer, Meu nome é Eduardo Cabral.
 - 💡 Tenho interesse em desenvolvimento Front-end e Back-end.
 - 📚 Estou sempre buscando aprender novas tecnologias.
 - 🎯 Meu objetivo é evoluir como desenvolvedor e criar projetos cada vez melhores.
